@@ -1,14 +1,16 @@
-# Olist E-Commerce Analysis
+# Olist Delivery & Reviews
 
-Customers rated on-time deliveries **4.29 out of 5** and late deliveries **2.27**. Delivery was one part of a broader analysis of what customers bought, how they paid, and how they rated their orders.
+How much does delivery timing matter to Olist customers? Orders that arrived on time averaged **4.29 out of 5** in customer reviews. Late orders averaged **2.27**.
 
 [Notebook](solution.ipynb) · [Questions](questions.txt)
 
 ![Average review score by delivery status](finding.png)
 
-Health and beauty generated the most revenue. The bed, bath and table category led by order volume. São Paulo had the most customers and the highest revenue.
+## Findings
 
-Credit cards were the most common payment method, followed by boleto. Customers paid for **53,174 orders** in installments, averaging **4.71 installments** on those orders.
+Health and beauty, watches and gifts, and bed, bath and table brought in the most revenue. By order count, bed, bath and table came first, followed by health and beauty and then sports and leisure. São Paulo led in both customer numbers and revenue.
+
+Credit cards were the most popular way to pay, followed by boleto. Customers paid for **53,174 orders** in installments, averaging **4.71 installments** per order.
 
 ## Data and setup
 

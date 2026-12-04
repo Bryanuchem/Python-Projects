@@ -1,14 +1,16 @@
-# PowerCharge EV Charging Demand
+# PowerCharge EV
 
-Recorded EV charging demand peaked at **06:00 UTC**. For a utility deciding where to add capacity, the next question is whether that charging peak coincides with peak demand on the wider grid.
+EV charging peaked at **06:00 UTC**. To understand what that meant for the grid, I looked at where the demand came from, how customers charged, and which substations were approaching capacity.
 
 [Notebook](solution.ipynb) · [Questions](questions.txt)
 
 ![Hourly EV charging consumption](finding.png)
 
-Residential customers more often charged weekly than daily or occasionally. Average charging consumption varied slightly across clear, rainy and snowy conditions.
+## Findings
 
-The analysis recommends collecting total electricity demand at each substation. Comparing that demand with charging activity over the same hours would help identify where a capacity upgrade is warranted.
+Residential customers were more likely to charge weekly than daily or occasionally. Average electricity use varied only slightly between clear, rainy and snowy conditions.
+
+The notebook flags substations with estimated utilization above 80% for a closer look. Before choosing where to upgrade, the utility would need total demand at each substation for the same hours. That would show whether EV charging and the wider grid peak together.
 
 ## Data and setup
 

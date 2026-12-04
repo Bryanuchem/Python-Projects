@@ -1,12 +1,14 @@
-# NYC Yellow Taxi Trips
+# NYC Taxi Demand
 
-Where and when did people hail yellow taxis in January 2016? Manhattan led the boroughs in both pickups and total fares.
+Where were New York’s yellow taxis busiest in January 2016? Manhattan had the most pickups and generated the highest total fares.
 
 [Notebook](solution.ipynb) · [Questions](questions.txt)
 
 ![Yellow taxi pickups by hour of day](finding.png)
 
-The notebook compares pickup patterns by hour and weekday, then examines fares, tips, trip lengths and speeds. It also identifies a small group of long trips with low fares. Those trips are worth examining because they kept a cab occupied for relatively little fare revenue. Assessing profitability would require operating costs.
+## Findings
+
+I compared pickups by hour and weekday, then looked at how trip speeds changed throughout the day. I also checked for rides that took a long time or covered a long distance but earned a low fare. Only a small number of trips in the sample fit that pattern. Measuring the actual profit on those rides would also require the drivers’ costs.
 
 ## Data and setup
 

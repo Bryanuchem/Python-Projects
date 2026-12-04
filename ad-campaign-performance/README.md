@@ -1,14 +1,16 @@
 # Ad Campaign Performance
 
-Which ads drew clicks, and which turned those clicks into conversions? Campaign **916** had the lowest average cost per conversion. Across the dataset, **32.86%** of recorded conversions were approved.
+Campaign **916** had the lowest average cost per conversion. To see where the other campaigns lost people, I followed each one from impressions to clicks, conversions and approvals.
 
 [Notebook](solution.ipynb) · [Questions](questions.txt)
 
 ![Click-through and conversion rates by gender](finding.png)
 
-People aged **45–49** had the highest click-through rate, while those aged **30–34** had the highest conversion rate. Among people who converted, men aged **40–44** had the highest approval rate.
+## Findings
 
-Every campaign saw its largest drop between impressions and clicks. That makes ad creative and audience targeting natural places to test improvements.
+The biggest drop in every campaign came between seeing an ad and clicking it. People aged **45–49** clicked through at the highest rate, while those aged **30–34** had the highest conversion rate.
+
+Across all campaigns, **32.86%** of conversions were approved. Men aged **40–44** had the highest approval rate once they converted.
 
 ## Data and setup
 

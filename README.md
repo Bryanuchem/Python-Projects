@@ -2,12 +2,12 @@
 
 Four projects exploring how people shop, respond to ads, travel and charge electric vehicles.
 
-| Project | Questions explored |
-| --- | --- |
-| [Olist E-Commerce Analysis](olist-delivery/) | Which products drive sales, how do customers pay, and how does delivery timing relate to reviews? |
-| [Ad Campaign Performance](ad-campaign-performance/) | Which campaigns earn conversions at the lowest cost, and which audiences respond? |
-| [NYC Yellow Taxi Trips](nyc-taxi-demand/) | Where and when do pickups peak, and how do fares and trip lengths vary? |
-| [PowerCharge EV Charging Demand](powercharge-ev/) | When does charging demand peak, and which substations warrant closer study? |
+| Project | Questions explored | Python skills |
+| --- | --- | --- |
+| [Olist Delivery & Reviews](olist-delivery/) | Which products drive sales, how do customers pay, and how does delivery timing relate to reviews? | Joining orders and reviews, comparing customer groups |
+| [Ad Campaign Performance](ad-campaign-performance/) | Which campaigns earn conversions at the lowest cost, and which audiences respond? | Campaign metrics, conversion funnels |
+| [NYC Taxi Demand](nyc-taxi-demand/) | Where and when do pickups peak, and how do fares and trip lengths vary? | Time series, fares and geographic comparisons |
+| [PowerCharge EV](powercharge-ev/) | When does charging demand peak, and which substations warrant closer study? | Joining station and weather data, comparing hourly demand |
 
 ## Delivery timing and customer reviews at Olist
 
