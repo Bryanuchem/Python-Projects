@@ -1,0 +1,3 @@
+1. When during the day do pickups peak?
+2. How does average daily pickup volume vary by day of week?
+3. Which dates were busiest and which pickup zones recorded the most trips?

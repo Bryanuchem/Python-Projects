@@ -1,0 +1,3 @@
+1. Which hours account for the greatest observed charging energy?
+2. Which substations account for the most recorded energy?
+3. How much of the charging data can be linked to weather or to an unambiguous substation record?
