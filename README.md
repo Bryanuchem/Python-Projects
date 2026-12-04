@@ -1,37 +1,20 @@
-# 🐍 Python Data Analysis Projects  
+# Python Data Analysis Portfolio
 
-This section contains my Python-based data analysis projects, divided into **synthetic datasets** for practice and **real-world datasets** for practical business insights.  
+Four case studies on marketplace operations, marketing performance, urban mobility and energy demand. Each links a business question to a reproducible analysis and a result you can inspect directly on GitHub.
 
-Each project includes:  
-- A **Jupyter Notebook** (`.ipynb`) with step-by-step analysis  
-- The **dataset** used (`.csv`)  
-- A dedicated **README.md** summarizing insights and methods  
+| Case study | Business focus | Python skills |
+| --- | --- | --- |
+| [Olist Delivery & Reviews](olist-delivery/) | Where delivery delays concentrate and how they relate to review scores | Validated joins, order-level metrics, segmentation |
+| [Ad Campaign Performance](ad-campaign-performance/) | Which campaigns convert spend into approved outcomes | Funnel analysis, weighted rates, audience comparisons |
+| [NYC Taxi Demand](nyc-taxi-demand/) | When pickups peak across a month of citywide trips | Parquet column selection, date filters, time-series aggregation |
+| [PowerCharge EV](powercharge-ev/) | Where recorded energy use concentrates and how much data joins cleanly | Coverage checks, time-of-day analysis, duplicate handling |
 
----
+### Featured finding from Olist
 
-## 🔹 Synthetic Datasets  
+![Average review scores for on-time and late Olist deliveries](olist-delivery/finding.png)
 
-1. **Food Delivery** – Order trends, delivery times, and customer preferences  
-2. **Banking** – Customer segmentation, RFM analysis, and churn prediction  
-3. **Streaming** – Content performance, user engagement, and retention analysis  
-4. **Crypto** – Bitcoin price trends, volatility, and trading patterns  
-5. **Mental Health** – Survey analysis on workplace stress and mental well-being  
-6. **Bike Sales** – Customer demographics, sales trends, and product insights  
+> Across 96,470 eligible deliveries, on-time orders averaged 4.29 out of 5. Late orders averaged 2.27.
 
----
+Each project includes its questions, a notebook with saved results, and data setup instructions. Install the shared environment with `python -m pip install -r requirements.txt`.
 
-## 🔹 Real-World Datasets  
-
-1. **HR Employee Attrition** – Workforce attrition drivers and predictive insights  
-2. **E-Commerce** – Sales performance, profitability, and customer insights  
-3. **Social Media** – Engagement metrics, content reach, and audience behavior  
-
----
-
-## 🛠️ Tools & Libraries  
-
-- **Python**: Pandas, NumPy, Matplotlib, Seaborn  
-- **Jupyter Notebook** for workflow  
-- **EDA & Visualization** for insights  
-
----
+[Explore the SQL portfolio](https://github.com/Bryanuchem/SQL-Projects)
