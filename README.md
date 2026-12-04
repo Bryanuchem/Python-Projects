@@ -1,20 +1,18 @@
 # Python Data Analysis Portfolio
 
-Four case studies on marketplace operations, marketing performance, urban mobility and energy demand. Each links a business question to a reproducible analysis and a result you can inspect directly on GitHub.
+Four projects exploring how people shop, respond to ads, travel and charge electric vehicles.
 
-| Case study | Business focus | Python skills |
-| --- | --- | --- |
-| [Olist Delivery & Reviews](olist-delivery/) | Where delivery delays concentrate and how they relate to review scores | Validated joins, order-level metrics, segmentation |
-| [Ad Campaign Performance](ad-campaign-performance/) | Which campaigns convert spend into approved outcomes | Funnel analysis, weighted rates, audience comparisons |
-| [NYC Taxi Demand](nyc-taxi-demand/) | When pickups peak across a month of citywide trips | Parquet column selection, date filters, time-series aggregation |
-| [PowerCharge EV](powercharge-ev/) | Where recorded energy use concentrates and how much data joins cleanly | Coverage checks, time-of-day analysis, duplicate handling |
+| Project | Questions explored |
+| --- | --- |
+| [Olist E-Commerce Analysis](olist-delivery/) | Which products drive sales, how do customers pay, and how does delivery timing relate to reviews? |
+| [Ad Campaign Performance](ad-campaign-performance/) | Which campaigns earn conversions at the lowest cost, and which audiences respond? |
+| [NYC Yellow Taxi Trips](nyc-taxi-demand/) | Where and when do pickups peak, and how do fares and trip lengths vary? |
+| [PowerCharge EV Charging Demand](powercharge-ev/) | When does charging demand peak, and which substations warrant closer study? |
 
-### Featured finding from Olist
+## Delivery timing and customer reviews at Olist
 
 ![Average review scores for on-time and late Olist deliveries](olist-delivery/finding.png)
 
-> The original Olist summary reports an average review score of 4.29 for on-time deliveries and 2.27 for late deliveries.
-
-Each project links to the original notebook, its saved results, and notes on the data and setup.
+Customers gave on-time deliveries an average of **4.29 stars**. Late deliveries averaged **2.27 stars**.
 
 [Explore the SQL portfolio](https://github.com/Bryanuchem/SQL-Projects)

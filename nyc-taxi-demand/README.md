@@ -1,22 +1,13 @@
-# NYC Taxi Demand
+# NYC Yellow Taxi Trips
 
-A fleet planner wants to understand when yellow taxi pickups concentrate and how daily demand varies. The analysis measures recorded pickups during January 2016.
+Where and when did people hail yellow taxis in January 2016? Manhattan led the boroughs in both pickups and total fares.
 
-[Original notebook](solution.ipynb) · [Original questions](questions.txt)
+[Notebook](solution.ipynb) · [Questions](questions.txt)
 
-![Trip counts by pickup hour](finding.png)
+![Yellow taxi pickups by hour of day](finding.png)
 
-## From the original notebook summary
-
-These excerpts and the chart above come from the original notebook and its saved outputs.
-
-> - Manhattan consistently shows the highest demand for pickups.
-> - Manhattan generates the highest total fares.
-> - Average trip speeds were analyzed by time of day, showing how speeds vary throughout the hours.
-> - Potentially unprofitable trips (low fares, long durations/distances) were identified and analyzed by hour and zone, although the number of such trips in this dataset sample was small.
-
-The original summary contains placeholders for several percentages. The notebook keeps those placeholders as authored.
+The notebook compares pickup patterns by hour and weekday, then examines fares, tips, trip lengths and speeds. It also identifies a small group of long trips with low fares. Those trips are worth examining because they kept a cab occupied for relatively little fare revenue. Assessing profitability would require operating costs.
 
 ## Data and setup
 
-The [NYC TLC trip records](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) provide the [January 2016 yellow taxi Parquet](https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2016-01.parquet). The original notebook reads it from its working directory. Borough sections expect a precomputed `pickup_borough` field, which is absent from the current release. The mapping section also expects the taxi zone shapefile and its companion files in `data/`.
+Place the January 2016 yellow taxi Parquet next to `solution.ipynb`. The borough analysis also requires a `pickup_borough` column derived from the pickup zone. The map reads `data/taxi_zones.shp` and its companion files. [Trip data](https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2016-01.parquet) · [TLC records and zone files](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)

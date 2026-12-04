@@ -1,25 +1,15 @@
-# Olist Delivery & Reviews
+# Olist E-Commerce Analysis
 
-A marketplace operations team needs to know where late deliveries are most common and whether late orders receive worse reviews. Those signals can help prioritize fulfillment investigations.
+Customers rated on-time deliveries **4.29 out of 5** and late deliveries **2.27**. Delivery was one part of a broader analysis of what customers bought, how they paid, and how they rated their orders.
 
-[Original notebook](solution.ipynb) · [Original questions](questions.txt)
+[Notebook](solution.ipynb) · [Questions](questions.txt)
 
 ![Average review score by delivery status](finding.png)
 
-## From the original notebook summary
+Health and beauty generated the most revenue. The bed, bath and table category led by order volume. São Paulo had the most customers and the highest revenue.
 
-These excerpts and the chart above come from the original notebook and its saved outputs.
-
-> - Top Revenue Categories: 'health_beauty', 'watches_gifts', 'bed_bath_table'
-> - Top Order Volume Categories: 'bed_bath_table', 'health_beauty', 'sports_leisure'
-> - Top States by Customers and Revenue: SP (Sao Paulo) leads significantly in both the number of customers and total revenue.
-> - Average Review Score for On-Time Deliveries (4.29) is significantly higher than for Late Deliveries (2.27).
-> - Distribution of Orders by Payment Type: Credit card is also the most frequent payment type, followed by Boleto.
-> - Number of orders paid in installments: 53,174
-> - Average number of installments for orders paid in installments: 4.71
-
-The original report uses dollar signs for some values. The dataset’s monetary amounts are in Brazilian reais.
+Credit cards were the most common payment method, followed by boleto. Customers paid for **53,174 orders** in installments, averaging **4.71 installments** on those orders.
 
 ## Data and setup
 
-The [Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) is published under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). For the original notebook, download and unpack all nine source CSVs next to `solution.ipynb`. The smaller files in `data/` are column extracts or compressed copies from the previous runnable edition. The original notebook reads the full CSVs.
+Place all nine Olist CSVs next to `solution.ipynb`. The files in `data/` contain selected columns or compressed copies. Monetary values are in Brazilian reais. [Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
