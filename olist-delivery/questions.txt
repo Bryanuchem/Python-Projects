@@ -1,3 +1,18 @@
-1. What share of eligible delivered orders arrived after the estimated delivery date?
-2. How do review scores differ between on-time and late orders?
-3. Which customer states have both substantial order volume and high late delivery rates?
+1. What is the total revenue, total orders, and average order value (AOV) for the full dataset?
+2. Which product categories generate the most revenue and highest order volume?
+3. What are the monthly and yearly sales trends? Are there seasonal spikes?
+4. Which sellers have the highest sales volume and revenue?
+5. How many unique customers are there, and what is the repeat purchase rate?
+6. Which states/regions have the most customers and highest revenue?
+7. What is the average customer lifetime value (CLV)?
+8. Do repeat customers spend more per order than first-time customers?
+9. What percentage of orders are delivered late compared to the estimated delivery date?
+10. Which product categories and sellers have the longest average delivery time?
+11. Is there a correlation between delivery delays and low review scores?
+12. How does shipping cost vary by product category, seller, and region?
+13. What is the average review score overall and by product category?
+14. Which categories and sellers have the highest and lowest satisfaction ratings?
+15. Are low ratings linked to specific issues like late delivery or damaged items?
+16. What is the distribution of payment types (credit card, boleto, voucher, etc.)?
+17. How many orders are paid in installments, and what is the average number of installments?
+18. Does the payment method affect the average order value or review score?

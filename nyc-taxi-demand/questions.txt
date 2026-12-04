@@ -1,3 +1,13 @@
-1. When during the day do pickups peak?
-2. How does average daily pickup volume vary by day of week?
-3. Which dates were busiest and which pickup zones recorded the most trips?
+1. How many trips happen daily/weekly/monthly?
+2. What are the peak pickup hours and busiest days of the week?
+3. Which pickup zones have the highest demand?
+4. What is the total revenue, average fare per trip, and average fare per mile?
+5. How much do tips contribute (%) to driver income?
+6. Which zones generate the highest total fares?
+7. What’s the distribution of trip distances and durations?
+8. What percentage of trips are very short (<1 mile) or long (>10 miles)?
+9. How do trip speeds vary by time of day?
+10. What is the distribution of payment methods (cash, card, others)?
+11. Do tipping behaviors differ by payment method?
+12. What are the cancellation or zero-fare trip rates (if present)?
+13. Which times/zones are unprofitable (low fares but long trips)?

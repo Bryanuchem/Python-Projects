@@ -6,6 +6,8 @@ A marketing team needs to decide which campaigns and audiences warrant more inve
 
 ![Ad Campaign Performance result chart](finding.png)
 
+The notebook opens with selected findings, then addresses all 13 original questions in order. It explains where the available data limits an answer.
+
 ## Findings
 
 Campaign 916 had the lowest cost per approval at 6.24 spend units across 24 approvals. 0.02% of impressions generated a recorded click overall.
@@ -25,3 +27,5 @@ unzip -o data/conversions.zip -d data
 ```
 
 Open `solution.ipynb` in Jupyter and run all cells.
+
+[Original Colab notebook](https://colab.research.google.com/drive/1FMlBQFc5pjmapjs3p_VAW-7q9J7_7ko8)

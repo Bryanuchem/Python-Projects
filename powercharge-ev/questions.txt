@@ -1,3 +1,7 @@
-1. Which hours account for the greatest observed charging energy?
-2. Which substations account for the most recorded energy?
-3. How much of the charging data can be linked to weather or to an unambiguous substation record?
+1. How much demand is driven by EVs, overall and regionally?
+2. When are peak EV charging times?
+3. How does it overlap with total electricity demand?
+4. Which substations are nearing/exceeding capacity?
+5. How do charging habits differ by customer type?
+6. Does weather affect EV charging demand?
+7. Where should PowerCharge prioritize upgrades?
