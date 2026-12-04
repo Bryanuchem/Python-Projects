@@ -13,8 +13,8 @@ Four case studies on marketplace operations, marketing performance, urban mobili
 
 ![Average review scores for on-time and late Olist deliveries](olist-delivery/finding.png)
 
-> Across 96,470 eligible deliveries, on-time orders averaged 4.29 out of 5. Late orders averaged 2.27.
+> The original Olist summary reports an average review score of 4.29 for on-time deliveries and 2.27 for late deliveries.
 
-Each project includes its questions, a notebook with saved results, and data setup instructions. Install the shared environment with `python -m pip install -r requirements.txt`.
+Each project links to the original notebook, its saved results, and notes on the data and setup.
 
 [Explore the SQL portfolio](https://github.com/Bryanuchem/SQL-Projects)

@@ -2,30 +2,20 @@
 
 A marketing team needs to decide which campaigns and audiences warrant more investigation before reallocating budget. Spend and conversion quality matter alongside click volume.
 
-[Analysis notebook](solution.ipynb) · [Business questions](questions.txt)
+[Original notebook](solution.ipynb) · [Original questions](questions.txt)
 
-![Ad Campaign Performance result chart](finding.png)
+![Average click-through and conversion rates by gender](finding.png)
 
-The notebook opens with selected findings, then addresses all 13 original questions in order. It explains where the available data limits an answer.
+## From the original notebook summary
 
-## Findings
+These excerpts and the chart above come from the original notebook and its saved outputs.
 
-Campaign 916 had the lowest cost per approval at 6.24 spend units across 24 approvals. 0.02% of impressions generated a recorded click overall.
+> - Campaign **916** had the lowest average cost per conversion.
+> - The age group **45-49** had the highest CTR, while the **30-34** age group had the highest conversion rate.
+> - The biggest drop-off in the funnel for all campaigns occurred between **Impressions and Clicks**, highlighting a potential area for improvement in ad creative or targeting to increase initial engagement.
+> - Overall, about **32.86%** of total conversions were approved.
+> - The audience segment **40-44 M** had the highest approval rate after conversion.
 
-Spend and conversion counts are summed before ratios are calculated. Zero denominators are undefined. The dataset has no realized revenue, and event totals do not show individual attribution paths.
+## Data and setup
 
-## Data and reproducibility
-
-[KAG_conversion_data](https://www.kaggle.com/datasets/tarunsaini9785/kag-conversion-data). The notebook uses the original CSV filename and campaign, spend, impression, click and conversion columns.
-
-Install the dependencies from the repository root with `python -m pip install -r requirements.txt`. Download into `data/` before running. The notebook reads the original CSV locally.
-
-```sh
-mkdir -p data
-curl -fL https://api.kaggle.com/v1/datasets/download/tarunsaini9785/kag-conversion-data -o data/conversions.zip
-unzip -o data/conversions.zip -d data
-```
-
-Open `solution.ipynb` in Jupyter and run all cells.
-
-[Original Colab notebook](https://colab.research.google.com/drive/1FMlBQFc5pjmapjs3p_VAW-7q9J7_7ko8)
+Download [KAG_conversion_data.csv](https://www.kaggle.com/datasets/tarunsaini9785/kag-conversion-data) and place it next to `solution.ipynb`. The notebook’s saved recommendations use its own metrics. The source provides spend and conversion counts, with no realized revenue field.

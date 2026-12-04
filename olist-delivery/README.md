@@ -2,24 +2,24 @@
 
 A marketplace operations team needs to know where late deliveries are most common and whether late orders receive worse reviews. Those signals can help prioritize fulfillment investigations.
 
-[Analysis notebook](solution.ipynb) · [Business questions](questions.txt)
+[Original notebook](solution.ipynb) · [Original questions](questions.txt)
 
-![Olist Delivery & Reviews result chart](finding.png)
+![Average review score by delivery status](finding.png)
 
-The notebook opens with selected findings, then addresses all 18 original questions in order. It explains where the available data limits an answer.
+## From the original notebook summary
 
-## Findings
+These excerpts and the chart above come from the original notebook and its saved outputs.
 
-96,470 eligible deliveries; 6.8% arrived late. On-time orders averaged 4.29/5 versus 2.27/5 for late orders.
+> - Top Revenue Categories: 'health_beauty', 'watches_gifts', 'bed_bath_table'
+> - Top Order Volume Categories: 'bed_bath_table', 'health_beauty', 'sports_leisure'
+> - Top States by Customers and Revenue: SP (Sao Paulo) leads significantly in both the number of customers and total revenue.
+> - Average Review Score for On-Time Deliveries (4.29) is significantly higher than for Late Deliveries (2.27).
+> - Distribution of Orders by Payment Type: Credit card is also the most frequent payment type, followed by Boleto.
+> - Number of orders paid in installments: 53,174
+> - Average number of installments for orders paid in installments: 4.71
 
-The unit is one delivered order with both dates present. A delivery is late if it arrives after the estimated **calendar date**. Multiple reviews are averaged at order level. The comparison is descriptive and covers orders with observed reviews.
+The original report uses dollar signs for some values. The dataset’s monetary amounts are in Brazilian reais.
 
-## Data and reproducibility
+## Data and setup
 
-[Olist Brazilian E-Commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), published by Olist under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Seven source tables are bundled as gzip-compressed CSVs. For tables with unused columns, the repository includes a column subset. These adaptations are shared under the same license.
-
-Install the dependencies from the repository root with `python -m pip install -r requirements.txt`. Run the notebook from this project folder. The required files are included in `data/`.
-
-Open `solution.ipynb` in Jupyter and run all cells.
-
-[Original Colab notebook](https://colab.research.google.com/drive/1pql7E3K2zQgXSiPwxDZVXkbvklvIumqh)
+The [Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) is published under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). For the original notebook, download and unpack all nine source CSVs next to `solution.ipynb`. The smaller files in `data/` are column extracts or compressed copies from the previous runnable edition. The original notebook reads the full CSVs.
