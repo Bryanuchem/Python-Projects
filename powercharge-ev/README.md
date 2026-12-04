@@ -29,7 +29,7 @@ Place the two prepared location files and `weather_dataset.csv` beside the noteb
 To explore the saved results, open [solution.ipynb](solution.ipynb) on GitHub. To run the analysis locally, prepare the inputs above, then run these commands from this project folder.
 
 ```sh
-python -m pip install -r ../requirements.txt seaborn plotly
+python -m pip install -r ../requirements.txt
 python -m jupyter lab solution.ipynb
 ```
 

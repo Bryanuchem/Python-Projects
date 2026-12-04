@@ -29,7 +29,7 @@ The public sellers CSV identifies sellers by ID. The notebook also reads a prepa
 To explore the saved results, open [solution.ipynb](solution.ipynb) on GitHub. To run the analysis locally, prepare the inputs above, then run these commands from this project folder.
 
 ```sh
-python -m pip install -r ../requirements.txt seaborn
+python -m pip install -r ../requirements.txt
 python -m jupyter lab solution.ipynb
 ```
 
