@@ -15,4 +15,13 @@ Four projects exploring how people shop, respond to ads, travel and charge elect
 
 Customers gave on-time deliveries an average of **4.29 stars**. Late deliveries averaged **2.27 stars**.
 
+## Using the portfolio
+
+Each project page summarizes the business questions, methods and findings. Open its notebook on GitHub to browse the full analysis and saved charts. For a local run, clone the repository, open the project folder, and follow its **Data and setup** section for inputs and dependencies.
+
+```sh
+git clone https://github.com/Bryanuchem/Python-Projects.git
+cd Python-Projects
+```
+
 [Explore the SQL portfolio](https://github.com/Bryanuchem/SQL-Projects)
