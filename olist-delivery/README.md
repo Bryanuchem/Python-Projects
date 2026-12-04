@@ -6,6 +6,8 @@ A marketplace operations team needs to know where late deliveries are most commo
 
 ![Olist Delivery & Reviews result chart](finding.png)
 
+The notebook opens with selected findings, then addresses all 18 original questions in order. It explains where the available data limits an answer.
+
 ## Findings
 
 96,470 eligible deliveries; 6.8% arrived late. On-time orders averaged 4.29/5 versus 2.27/5 for late orders.
@@ -14,8 +16,10 @@ The unit is one delivered order with both dates present. A delivery is late if i
 
 ## Data and reproducibility
 
-[Olist Brazilian E-Commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), published by Olist under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The three tables are bundled as gzip-compressed CSVs. The reviews table is adapted to retain only order ID and review score. The adapted table is shared under the same license.
+[Olist Brazilian E-Commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), published by Olist under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Seven source tables are bundled as gzip-compressed CSVs. For tables with unused columns, the repository includes a column subset. These adaptations are shared under the same license.
 
 Install the dependencies from the repository root with `python -m pip install -r requirements.txt`. Run the notebook from this project folder. The required files are included in `data/`.
 
 Open `solution.ipynb` in Jupyter and run all cells.
+
+[Original Colab notebook](https://colab.research.google.com/drive/1pql7E3K2zQgXSiPwxDZVXkbvklvIumqh)

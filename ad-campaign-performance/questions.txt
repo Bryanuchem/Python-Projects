@@ -1,3 +1,13 @@
-1. Which campaigns turn spend into approved conversions most efficiently?
-2. Where does the measured conversion funnel narrow?
-3. Which age groups deliver approved conversions at credible sample sizes?
+1. What is the overall Click-Through Rate (CTR), Conversion Rate (CR), Cost Per Click (CPC), and Return on Investment (ROI) for the entire dataset?
+2. How do Campaign A and Campaign B compare in performance across these metrics?
+3. Which age group has the highest CTR?
+4. Which age group has the highest conversion rate?
+5. Do men or women have a better CTR and CR overall?
+6. Within each interest category, which audience segment converts best?
+7. Which campaigns or audience segments generate the lowest cost per conversion?
+8. Are there campaigns where increasing budget could yield higher ROI?
+9. Which ads are generating clicks but no conversions, and should be paused?
+10. What percentage of impressions → clicks → total conversions → approved conversions do we see for each campaign?
+11. Where in the funnel is the biggest drop-off happening?
+12. What proportion of total conversions get approved?
+13. Which audience segment has the highest approval rate after conversion?
