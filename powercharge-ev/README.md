@@ -2,24 +2,21 @@
 
 A utility planning team wants to identify where and when recorded EV energy use is concentrated and whether the available weather and capacity data are suitable for further investigation.
 
-[Analysis notebook](solution.ipynb) · [Business questions](questions.txt)
+[Original notebook](solution.ipynb) · [Original questions](questions.txt)
 
-![PowerCharge EV result chart](finding.png)
+![Hourly EV charging consumption](finding.png)
 
-The notebook opens with selected findings, then addresses all 7 original questions in order. It explains where the available data limits an answer.
+## From the original notebook summary
 
-## Findings
+These excerpts and the chart above come from the original notebook and its saved outputs.
 
-After removing 403 exact repeats, 19:00 had the most recorded energy (4,561 kWh). 100.0% of records matched weather at the same station and timestamp.
+> - **Peak Charging Times:** The analysis of hourly consumption identified peak EV charging times, which is crucial for understanding the strain on the grid at specific hours. The peak charging hour was identified at 6 AM (UTC).
+> - **Charging Habits:** Customer charging habits differ across customer types (Commercial, Industrial, Residential). Understanding these differences can help in developing targeted strategies for load management and optimizing charging infrastructure. For example, Residential customers show a higher tendency for weekly charging habits compared to daily or occasional.
+> - **Weather Impact:** The analysis showed a slight variation in average electricity consumption across different weather conditions (Clear, Rainy, Snowy). While the differences may not be drastic in this dataset, it's important to consider potential weather impacts on charging demand, especially in extreme conditions.
+> - **Further Data Collection:** To gain a more comprehensive understanding, consider collecting data on total electricity demand to analyze the true overlap with EV charging and identify potential grid constraints more accurately. Continue monitoring EV charging patterns and weather impacts to refine strategies.
 
-The main results use distinct rows because there is no event ID. The notebook also reports the peak hour with every source row so readers can see how repeated rows affect the conclusion. A conflicting substation ID is excluded from the capacity lookup while its charging rows remain in demand totals. Weather coverage limits interpretation.
+The upgrade discussion in the original summary depends on its utilization calculation and prepared inputs.
 
-## Data and reproducibility
+## Data and setup
 
-Three CSVs supplied with the PowerCharge case study. Charging rows describe observed energy in kWh. The substation source describes line capacity in MW. The two measures require comparable time intervals and definitions before a utilization calculation.
-
-Install the dependencies from the repository root with `python -m pip install -r requirements.txt`. Run the notebook from this project folder. All three source files are included in `data/`.
-
-Open `solution.ipynb` in Jupyter and run all cells.
-
-[Original Colab notebook](https://colab.research.google.com/drive/1UqA83oCSILTPLgb3LI-2UBkJ_tHPZEyw)
+The three supplied source CSVs are in [data/](data/). The original notebook also expects `ev_distribution_with_location.csv` and `substations_with_location.csv`. Those prepared files were unavailable, so a clean rerun of the original requires recovering or reconstructing them.
